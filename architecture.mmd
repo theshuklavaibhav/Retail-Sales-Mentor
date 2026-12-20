@@ -1,0 +1,8 @@
+flowchart LR
+  A[CSV sources<br/>Customers, Products<br/>Sales Batch 1 and 2]
+  B[Azure Data Factory<br/>Copy Activity]
+  C[ADLS Gen2<br/>retail-sales-mentor<br/>source to landing]
+  D[Databricks Bronze<br/>Raw Delta + ingestion metadata]
+  E[Databricks Silver<br/>Clean, validate, deduplicate<br/>latest SaleID + rejected rows]
+  F[Databricks Gold<br/>daily_sales<br/>customer_sales<br/>category_sales<br/>top_products]
+  A --> B --> C --> D --> E --> F

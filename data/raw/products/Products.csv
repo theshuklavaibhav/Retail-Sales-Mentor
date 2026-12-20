@@ -1,0 +1,5 @@
+ProductID,ProductName,Category,UnitPrice
+P001,Laptop,Electronics,50000
+P002,Mouse,Accessories,500
+P003,Keyboard,Accessories,1500
+P004,Monitor,Electronics,12000

@@ -1,0 +1,23 @@
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Databricks local files
+.databricks/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
