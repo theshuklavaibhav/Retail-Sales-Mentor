@@ -1,0 +1,99 @@
+<mxfile host="app.diagrams.net" modified="2026-12-21T09:20:00.000Z" agent="Gemini" version="24.0.0" type="device">
+  <diagram id="retail-sales-pipeline" name="Retail Sales Pipeline">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="680" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title & Subtitle -->
+        <mxCell id="title" value="Retail Sales Data Engineering Pipeline" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;fontColor=#000000;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="234.5" y="20" width="700" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="ADF · ADLS Gen2 · Azure Databricks" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontColor=#1a1a1a;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="334.5" y="60" width="500" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- Top Row Cards -->
+        <mxCell id="node_csv" value="&lt;b style=&quot;font-size: 13px;&quot;&gt;CSV SOURCES&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Customers.csv&lt;br&gt;Products.csv&lt;br&gt;Sales Batch 1 + 2&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f2f5f9;strokeColor=#2c4760;strokeWidth=2;fontColor=#000000;fontFamily=Helvetica;align=center;verticalAlign=bottom;spacingBottom=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="110" width="210" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="icon_csv" value="" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 48 48%27%3E%3Crect x=%279%27 y=%276%27 width=%2730%27 height=%2736%27 rx=%274%27 fill=%27%232c4760%27/%3E%3Cpath d=%27M15 16h18v4H15zm0 8h18v4H15zm0 8h12v4H15z%27 fill=%27%23ffffff%27/%3E%3C/svg%3E;" vertex="1" parent="1">
+          <mxGeometry x="125" y="122" width="40" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="node_adf" value="&lt;b style=&quot;font-size: 13px;&quot;&gt;AZURE DATA FACTORY&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Linked service + datasets&lt;br&gt;Copy Activity&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f2f5f9;strokeColor=#2c4760;strokeWidth=2;fontColor=#000000;fontFamily=Helvetica;align=center;verticalAlign=bottom;spacingBottom=14;" vertex="1" parent="1">
+          <mxGeometry x="275" y="110" width="210" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="icon_adf" value="" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 48 48%27%3E%3Cpath fill=%27%230078d4%27 d=%27M8 38V20l10 6v-6l10 6v-6l12 7v11H8z%27/%3E%3Crect x=%2713%27 y=%2710%27 width=%278%27 height=%2714%27 rx=%272%27 fill=%27%2350e6ff%27/%3E%3Cpath fill=%27%23ffffff%27 d=%27M13 31h4v4h-4zm7 0h4v4h-4zm7 0h4v4h-4z%27/%3E%3C/svg%3E;" vertex="1" parent="1">
+          <mxGeometry x="360" y="122" width="40" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="node_adls" value="&lt;b style=&quot;font-size: 13px;&quot;&gt;ADLS GEN2&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Container: retail-sales-mentor&lt;br&gt;source/ → landing/&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f2f5f9;strokeColor=#2c4760;strokeWidth=2;fontColor=#000000;fontFamily=Helvetica;align=center;verticalAlign=bottom;spacingBottom=14;" vertex="1" parent="1">
+          <mxGeometry x="510" y="110" width="220" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="icon_adls" value="" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 48 48%27%3E%3Cpath fill=%27%230078d4%27 d=%27M8 14a6 6 0 0 1 6-6h7l4 5h15a6 6 0 0 1 6 6v15a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6V14z%27/%3E%3Cpath fill=%27%2350e6ff%27 d=%27M8 22h32v12a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6V22z%27/%3E%3C/svg%3E;" vertex="1" parent="1">
+          <mxGeometry x="600" y="122" width="40" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="node_catalog" value="&lt;b style=&quot;font-size: 13px;&quot;&gt;DATABRICKS CATALOG&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;retail_sales_mentor&lt;br&gt;Bronze → Silver → Gold schemas&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f2f5f9;strokeColor=#2c4760;strokeWidth=2;fontColor=#000000;fontFamily=Helvetica;align=center;verticalAlign=bottom;spacingBottom=14;" vertex="1" parent="1">
+          <mxGeometry x="755" y="110" width="374" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="icon_catalog" value="" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 48 48%27%3E%3Cpath fill=%27%23ff3621%27 d=%27M24 6L8 15l16 9 16-9-16-9zm0 14L8 11v7l16 9 16-9v-7l-16 9zm0 10L8 21v7l16 9 16-9v-7l-16 9zm0 10L8 31v4l16 9 16-9v-4l-16 9z%27/%3E%3C/svg%3E;" vertex="1" parent="1">
+          <mxGeometry x="922" y="122" width="40" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Bottom Row Cards -->
+        <mxCell id="node_bronze" value="&lt;b style=&quot;font-size: 13px;&quot;&gt;BRONZE — RAW DELTA&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;bronze.customers · bronze.products&lt;br&gt;bronze.sales&lt;br&gt;Raw records + ingest_ts, batch_id, source_file&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f2f5f9;strokeColor=#2c4760;strokeWidth=2;fontColor=#000000;fontFamily=Helvetica;align=center;verticalAlign=bottom;spacingBottom=14;" vertex="1" parent="1">
+          <mxGeometry x="55" y="325" width="320" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="icon_bronze" value="" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 48 48%27%3E%3Cellipse cx=%2724%27 cy=%2713%27 rx=%2714%27 ry=%276%27 fill=%27%23b87333%27/%3E%3Cpath fill=%27%239a5b24%27 d=%27M10 13v22c0 3.3 6.3 6 14 6s14-2.7 14-6V13c0 3.3-6.3 6-14 6s-14-2.7-14-6z%27/%3E%3C/svg%3E;" vertex="1" parent="1">
+          <mxGeometry x="195" y="337" width="40" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="node_silver" value="&lt;b style=&quot;font-size: 13px;&quot;&gt;SILVER — QUALITY&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;customers · products · sales&lt;br&gt;rejected_sales&lt;br&gt;Validate, deduplicate, latest SaleID&lt;br&gt;SaleAmount = Quantity × UnitPrice&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f2f5f9;strokeColor=#2c4760;strokeWidth=2;fontColor=#000000;fontFamily=Helvetica;align=center;verticalAlign=bottom;spacingBottom=14;" vertex="1" parent="1">
+          <mxGeometry x="425" y="325" width="320" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="icon_silver" value="" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 48 48%27%3E%3Cellipse cx=%2724%27 cy=%2713%27 rx=%2714%27 ry=%276%27 fill=%27%2394a3b8%27/%3E%3Cpath fill=%27%2364748b%27 d=%27M10 13v22c0 3.3 6.3 6 14 6s14-2.7 14-6V13c0 3.3-6.3 6-14 6s-14-2.7-14-6z%27/%3E%3C/svg%3E;" vertex="1" parent="1">
+          <mxGeometry x="565" y="337" width="40" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="node_gold" value="&lt;b style=&quot;font-size: 13px;&quot;&gt;GOLD — REPORTING&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;daily_sales · customer_sales&lt;br&gt;category_sales · top_products&lt;br&gt;Business-ready aggregates&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f2f5f9;strokeColor=#2c4760;strokeWidth=2;fontColor=#000000;fontFamily=Helvetica;align=center;verticalAlign=bottom;spacingBottom=14;" vertex="1" parent="1">
+          <mxGeometry x="795" y="325" width="320" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="icon_gold" value="" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 48 48%27%3E%3Cellipse cx=%2724%27 cy=%2713%27 rx=%2714%27 ry=%276%27 fill=%27%23eab308%27/%3E%3Cpath fill=%27%23ca8a04%27 d=%27M10 13v22c0 3.3 6.3 6 14 6s14-2.7 14-6V13c0 3.3-6.3 6-14 6s-14-2.7-14-6z%27/%3E%3C/svg%3E;" vertex="1" parent="1">
+          <mxGeometry x="935" y="337" width="40" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Arrows -->
+        <mxCell id="edge_1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#4a5d6e;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="node_csv" target="node_adf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_2" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#4a5d6e;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="node_adf" target="node_adls">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_3" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#4a5d6e;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="node_adls" target="node_catalog">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_4" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#4a5d6e;strokeWidth=2;endArrow=block;endFill=1;exitX=0.45;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="node_catalog" target="node_bronze">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_5" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#4a5d6e;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="node_bronze" target="node_silver">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_6" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#4a5d6e;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="node_silver" target="node_gold">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Replay Note Box -->
+        <mxCell id="note_replay" value="Replay: Bronze retains source history; already-ingested batch IDs are skipped.&lt;br&gt;Silver and Gold are rebuilt on rerun using overwrite writes (no Delta MERGE claimed)." style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#f2f5f9;strokeColor=#6b7f91;strokeWidth=1;fontColor=#1a1a1a;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="294.5" y="535" width="580" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Footer Text -->
+        <mxCell id="footer_text" value="Separate project container/catalog; existing Retail Orders Lakehouse resources remain untouched." style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#1a1a1a;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="284.5" y="600" width="600" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
