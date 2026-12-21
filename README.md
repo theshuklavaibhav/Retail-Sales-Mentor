@@ -17,7 +17,7 @@ rejected sales separately. Gold provides reporting aggregates.
 
 ## 2. Architecture
 
-See [architecture.png](architecture.png) for the visual architecture
+See [architecture.png](retail_sales_pipeline.drawio.png) for the visual architecture
 diagram.
 
 **Flow:** CSV sources → ADF Copy Activity → ADLS Gen2 landing →
